@@ -1,5 +1,11 @@
 [
   {
+    "id": "pi-datalab-beta",
+    "date": "December 10, 2026",
+    "title": "Pi DataLab 测试版发布",
+    "excerpt": "Pi DataLab 测试版现已正式上线！这个“人机协同”（human-in-the-loop）平台旨在将企业、AI 开发者及其他机构，与来自 Pi 全球实名认证用户网络的高质量人工输入连接起来。"
+  },
+  {
     "id": "developer-web-console",
     "date": "December 4, 2026",
     "title": "开发者 Web 控制台：使用 AI 智能体构建 Pi 应用",
