@@ -1,5 +1,11 @@
 [
   {
+    "id": "datalab-first-task",
+    "date": "December 17, 2026",
+    "title": "Pi DataLab 首项任务正式上线！",
+    "excerpt": "就在 Pi DataLab 测试版（Beta）上线短短几天后，该平台的首个任务现已面向特定地区的合格先锋正式开放！行业客户 Strata Captures 正在利用 Pi DataLab 收集人类活动..."
+  },
+  {
     "id": "pi-datalab-beta",
     "date": "December 10, 2026",
     "title": "Pi DataLab 测试版发布",
